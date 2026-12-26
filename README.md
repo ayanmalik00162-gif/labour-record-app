@@ -7,17 +7,17 @@
 
 ---
 
-## Download Android App (APK)
+## Direct Download for Android Mobile
 
-- **[Download LabourRecord-release.apk (2.6 MB)](https://github.com/ayanmalik00162-gif/labour-record-app/releases/download/v1.0.0/LabourRecord-release.apk)** *(Recommended for Android phones — Android 8.0 to 16)*
-- **[Download LabourRecord-debug.apk (19 MB)](https://github.com/ayanmalik00162-gif/labour-record-app/releases/download/v1.0.0/LabourRecord-debug.apk)** *(Testing build)*
-- **[Download LabourRecord-release.aab (5.2 MB)](https://github.com/ayanmalik00162-gif/labour-record-app/releases/download/v1.0.0/LabourRecord-release.aab)** *(Google Play Store App Bundle)*
+- **[Download LabourRecord-release.apk (2.6 MB) — Recommended](https://github.com/ayanmalik00162-gif/labour-record-app/raw/main/releases/LabourRecord-release.apk)** *(Android 8.0 to 16 • Signed • 100% Offline)*
+- **[Download LabourRecord-debug.apk (19 MB)](https://github.com/ayanmalik00162-gif/labour-record-app/raw/main/releases/LabourRecord-debug.apk)** *(Debug / testing build)*
+- **[Download LabourRecord-release.aab (5.2 MB)](https://github.com/ayanmalik00162-gif/labour-record-app/raw/main/releases/LabourRecord-release.aab)** *(Google Play Store App Bundle)*
 
-### Mobile Install Instructions (Android)
-1. Tap the **LabourRecord-release.apk** download link above on your Android phone.
-2. Open the downloaded file from your Notifications or **Downloads** folder.
-3. If prompted, allow **Install from unknown sources**.
-4. Tap **Install**, then **Open** — works 100% offline!
+### Android Phone par Install Karne ka Tareeqa
+1. Upar diye gaye **[LabourRecord-release.apk](https://github.com/ayanmalik00162-gif/labour-record-app/raw/main/releases/LabourRecord-release.apk)** link par tap karein.
+2. Download complete hone par Notifications ya **Downloads** folder se APK open karein.
+3. Agar **Install from unknown sources** pooche to **Allow** karein.
+4. **Install** par tap karein aur **Labour Record** open karein — 100% offline kaam karta hai!
 
 ---
 
